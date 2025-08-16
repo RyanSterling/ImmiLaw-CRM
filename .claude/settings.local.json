@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp add:*)",
+      "mcp__context7__resolve-library-id",
+      "WebFetch(domain:robertmarshall.dev)",
+      "Bash(claude mcp:*)",
+      "Bash(rm:*)",
+      "Bash(cd:*)",
+      "Bash(git remote remove:*)",
+      "Bash(git remote add:*)",
+      "Bash(cd:*)",
+      "Bash(cd:*)",
+      "Bash(cd:*)"
+    ],
+    "deny": []
+  }
+}

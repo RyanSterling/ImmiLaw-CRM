@@ -87,7 +87,7 @@ export function AuthForm({ mode }: AuthFormProps) {
           ? "Don't have an account? "
           : "Already have an account? "}
         <Link
-          to={mode === "signin" ? "/signup" : "/signin"}
+          to={mode === "signin" ? "/create-account" : "/login"}
           className="text-blue-600 hover:text-blue-500"
         >
           {mode === "signin" ? "Sign Up" : "Sign In"}

@@ -190,3 +190,57 @@ function MyComponent() {
 
 - Run `supabase-setup.sql` in your Supabase SQL editor to create payment tables
 - Ensure Row Level Security is enabled for user data protection
+
+## Development Powerhouse Setup
+
+This project is configured with Claude Code MCP servers for enhanced development productivity:
+
+### Available MCP Servers
+
+- **Context7** - Real-time documentation retrieval (✓ Active)
+- **Serena** - Semantic code search and editing (Installed)
+- **Sequential Thinking** - Structured reasoning for technical decisions (Installed)
+
+### Enhanced Development Workflow
+
+#### `/go` Command Pattern
+Use the `/go [feature specification]` pattern to trigger structured feature development:
+
+1. **Define Scope** - Start with clear verbal specification of the feature
+2. **Break Down** - Use Sequential Thinking to decompose complex features
+3. **Research** - Leverage Context7 for real-time API documentation
+4. **Search** - Use Serena for semantic code pattern discovery
+5. **Implement** - Let Claude synthesize code with full context
+
+#### Example Usage:
+```
+/go Implement user profile management with avatar upload, profile editing, and privacy controls
+```
+
+#### Compound Development Benefits:
+- 60-70% reduction in complex feature development time
+- Improved code quality through context-aware suggestions
+- Reduced mental overhead via structured thinking
+- More trustworthy AI assistance with real-time docs
+
+#### Voice-to-Code Integration (Optional)
+Consider adding WisprFlow for voice-driven development:
+- Faster feature specification iterations
+- More contextual planning discussions
+- Natural language to code translation
+
+### Development Best Practices
+
+1. **Start with Clear Scope** - Spend time upfront defining project boundaries
+2. **Use Structured Thinking** - Break complex problems into logical steps
+3. **Leverage Documentation** - Context7 eliminates "is this the old API?" moments
+4. **Pattern Recognition** - Use Serena to find similar implementations
+5. **Iterative Refinement** - Build features incrementally with AI feedback
+
+### Workflow Commands
+
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Production build with type checking
+- `npm run preview` - Test production build locally
+- `npm run lint` - Code quality checks
+- `npm run typecheck` - TypeScript validation (if available)
